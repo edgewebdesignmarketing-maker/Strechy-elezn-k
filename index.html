@@ -9,7 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="images/strecha-trnava-hero.webp">
+  <link rel="preload" as="image" href="images/strecha-hero-mobile.webp" media="(max-width: 767px)">
+  <link rel="preload" as="image" href="images/strecha-trnava-hero.webp" media="(min-width: 768px)">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -76,7 +77,10 @@
 
 <main>
   <section class="hero" aria-labelledby="hero-title">
-    <img class="hero__img" src="images/strecha-trnava-hero.webp" width="1388" height="1044" alt="Oplechovanie strechy z antracitového falcovaného plechu s dreveným podbitím – realizácia Strechy Železník" fetchpriority="high">
+    <picture>
+      <source media="(max-width: 767px)" srcset="images/strecha-hero-mobile.webp" width="471" height="911">
+      <img class="hero__img" src="images/strecha-trnava-hero.webp" width="1388" height="1044" alt="Rozostavaná strecha – latovanie a plechová krytina, realizácia Strechy Železník" fetchpriority="high">
+    </picture>
     <div class="hero__inner container">
       <a class="rating" href="#domov" aria-label="Hodnotenie 5 z 5 na Google, 7 recenzií">
         <span>Hodnotenie 5/5</span>
